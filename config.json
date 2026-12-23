@@ -1,6 +1,6 @@
 {
   "serverUrl": "https://gydegyefte-production.up.railway.app",
-  "latestVersion": "1.9.1",
+  "latestVersion": "1.9.2",
   "downloadUrl": "",
-  "releaseNotes": "ADINA v1.8.0 — Fichier unique portable + Mises à jour automatiques à distance + Config serveur dynamique"
+  "releaseNotes": "ADINA v1.9.2 — Serveur Railway permanent + Spin Royale + Top Likes + FR/EN + Mises à jour automatiques"
 }
